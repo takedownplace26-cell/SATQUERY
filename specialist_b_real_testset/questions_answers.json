@@ -1,0 +1,162 @@
+[
+  {
+    "index": 0,
+    "original_filename": "train_000010.png",
+    "image_t1_before": "pair_00_image_t1_before.png",
+    "image_t2_after": "pair_00_image_t2_after.png",
+    "human_change_captions": [
+      "a lane appears on the left and several houses are built at the bottom .",
+      "some part of a building appears on the bareland in the bottom .",
+      "some buildings appear at the bottom of the scene .",
+      "a house appears at the bottom of the scene .",
+      "a building and a path to forest appear ."
+    ],
+    "primary_description": "a lane appears on the left and several houses are built at the bottom .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 1,
+    "original_filename": "train_000013.png",
+    "image_t1_before": "pair_01_image_t1_before.png",
+    "image_t2_after": "pair_01_image_t2_after.png",
+    "human_change_captions": [
+      "a new road appears in the center and some trees are removed .",
+      "a road is built through the scene and some trees are removed in the top right corner .",
+      "a road has appeared between the two parts of trees .",
+      "a ring road has been constructed in the dense jungle .",
+      "a road appears in the forest ."
+    ],
+    "primary_description": "a new road appears in the center and some trees are removed .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 2,
+    "original_filename": "train_000014.png",
+    "image_t1_before": "pair_02_image_t1_before.png",
+    "image_t2_after": "pair_02_image_t2_after.png",
+    "human_change_captions": [
+      "many buildings appear alongside the road .",
+      "villas are built on the bareland along the road .",
+      "many villas and vegetation have appeared on the bareland .",
+      "some houses are built at the corner of the road .",
+      "many buildings appear around the road ."
+    ],
+    "primary_description": "many buildings appear alongside the road .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 3,
+    "original_filename": "train_000015.png",
+    "image_t1_before": "pair_03_image_t1_before.png",
+    "image_t2_after": "pair_03_image_t2_after.png",
+    "human_change_captions": [
+      "some houses line up neatly on either side of the road .",
+      "villas are built on the bareland along the road .",
+      "many houses are built around the road .",
+      "some houses are built at the crossroad .",
+      "many buildings have appeared on both sides of the road ."
+    ],
+    "primary_description": "some houses line up neatly on either side of the road .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 4,
+    "original_filename": "train_000016.png",
+    "image_t1_before": "pair_04_image_t1_before.png",
+    "image_t2_after": "pair_04_image_t2_after.png",
+    "human_change_captions": [
+      "several houses appear on the bareland at the bottom .",
+      "bareland along the road are replaced by a row of houses .",
+      "some houses and vegetation appear around the road .",
+      "a row of houses is built by the road .",
+      "many buildings with paths leading to the road appear beside the road ."
+    ],
+    "primary_description": "several houses appear on the bareland at the bottom .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 5,
+    "original_filename": "train_000017.png",
+    "image_t1_before": "pair_05_image_t1_before.png",
+    "image_t2_after": "pair_05_image_t2_after.png",
+    "human_change_captions": [
+      "a vital with a parking lot is built on the bareland alongside the road .",
+      "a house appears on the bareland in the middle .",
+      "a villa is built beside the road .",
+      "a new house is built at the corner of the road .",
+      "a house surrounded by roads is built ."
+    ],
+    "primary_description": "a vital with a parking lot is built on the bareland alongside the road .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 6,
+    "original_filename": "train_000021.png",
+    "image_t1_before": "pair_06_image_t1_before.png",
+    "image_t2_after": "pair_06_image_t2_after.png",
+    "human_change_captions": [
+      "a small house appears next to a big house in the right of the scene .",
+      "a building is built next to a villa beside the road .",
+      "a small house is removed .",
+      "a small house is built next to another one .",
+      "a building attached to an existing house shows up in the residential area ."
+    ],
+    "primary_description": "a small house appears next to a big house in the right of the scene .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 7,
+    "original_filename": "train_000022.png",
+    "image_t1_before": "pair_07_image_t1_before.png",
+    "image_t2_after": "pair_07_image_t2_after.png",
+    "human_change_captions": [
+      "some vitals are constructed by the roadside in the residential area .",
+      "some villas are built along the old houses on both sides of the road .",
+      "some buildings are built in the corner of the scene .",
+      "three houses are built near the road corner .",
+      "more buildings show up along the road ."
+    ],
+    "primary_description": "some vitals are constructed by the roadside in the residential area .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 8,
+    "original_filename": "train_000023.png",
+    "image_t1_before": "pair_08_image_t1_before.png",
+    "image_t2_after": "pair_08_image_t2_after.png",
+    "human_change_captions": [
+      "several buildings are neatly arranged alongside the road .",
+      "a row of villas replace the bareland beside the road in the bottom left corner .",
+      "some houses appear along the road .",
+      "a row of houses is built by the road .",
+      "more buildings appear beside the road ."
+    ],
+    "primary_description": "several buildings are neatly arranged alongside the road .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  },
+  {
+    "index": 9,
+    "original_filename": "train_000024.png",
+    "image_t1_before": "pair_09_image_t1_before.png",
+    "image_t2_after": "pair_09_image_t2_after.png",
+    "human_change_captions": [
+      "two houses appear on both sides of the original house .",
+      "some plants are removed and two buildings are built beside the circular road in the bottom right corner .",
+      "some houses are built beside the forest .",
+      "two houses are built at the end of the road .",
+      "two houses are built and some of the roads disappear ."
+    ],
+    "primary_description": "two houses appear on both sides of the original house .",
+    "dataset_split": "train",
+    "location": "Texas, USA (LEVIR-CC Authentic Satellite Acquisition)"
+  }
+]

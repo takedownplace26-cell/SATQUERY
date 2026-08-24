@@ -1,0 +1,35 @@
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Python / Backend
+**/__pycache__/
+*.py[cod]
+*$py.class
+backend/.pytest_cache/
+backend/.venv/
+backend/venv/
+backend/env/
+backend/.env
+.env
+
+# Local Raster Scratchpad & preview cache
+backend/data/cache/*
+!backend/data/cache/.gitkeep
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/tiles/*
+!backend/data/tiles/.gitkeep
+
+# Temporary scripts & System files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
