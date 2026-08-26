@@ -133,6 +133,28 @@ export default function Home() {
           modality: "Optical",
         },
       ]);
+      setDetectedFeatures([
+        {
+          type: "Feature",
+          id: "feat-runway-delhi",
+          properties: {
+            label: "Main Runway 28/10",
+            confidence: 0.962,
+            spatial_extent: [77.085, 28.545, 77.115, 28.565],
+            details: "Primary asphalt runway surface (3,810m x 45m).",
+          },
+          geometry: {
+            type: "Polygon",
+            coordinates: [[
+              [77.085, 28.545],
+              [77.115, 28.545],
+              [77.115, 28.565],
+              [77.085, 28.565],
+              [77.085, 28.545],
+            ]],
+          },
+        },
+      ]);
     } else if (presetType === "bitemporal") {
       setPrompt("What changed between 2023 and 2024? Show urban growth and construction difference");
       setMapCenter([37.7749, -122.4194]);
@@ -169,6 +191,29 @@ export default function Home() {
       setImageOverlays([
         { id: r1.image_id, url: r1.preview_url, bounds: r1.bounds as [number, number, number, number], label: "2023 Baseline", modality: "Optical" },
         { id: r2.image_id, url: r2.preview_url, bounds: r2.bounds as [number, number, number, number], label: "2024 Post-Event", modality: "Optical" },
+      ]);
+      setDetectedFeatures([
+        {
+          type: "Feature",
+          id: "feat-change-sf",
+          properties: {
+            label: "Vegetation loss -> Urban construction",
+            confidence: 0.974,
+            change_pct: 24.5,
+            spatial_extent: [-122.44, 37.75, -122.40, 37.79],
+            details: "Commercial and residential infrastructure development identified across Mission Bay sector.",
+          },
+          geometry: {
+            type: "Polygon",
+            coordinates: [[
+              [-122.44, 37.75],
+              [-122.40, 37.75],
+              [-122.40, 37.79],
+              [-122.44, 37.79],
+              [-122.44, 37.75],
+            ]],
+          },
+        },
       ]);
     } else if (presetType === "opt_sar") {
       setPrompt("Analyze structural features and water boundaries using joint optical and SAR microwave data");
@@ -207,6 +252,28 @@ export default function Home() {
         { id: rOpt.image_id, url: rOpt.preview_url, bounds: rOpt.bounds as [number, number, number, number], label: "Sentinel-2 Optical", modality: "Optical" },
         { id: rSar.image_id, url: rSar.preview_url, bounds: rSar.bounds as [number, number, number, number], label: "Sentinel-1 SAR Radar", modality: "SAR" },
       ]);
+      setDetectedFeatures([
+        {
+          type: "Feature",
+          id: "feat-flood-assam",
+          properties: {
+            label: "SAR Inundation Zone",
+            confidence: 0.981,
+            spatial_extent: [91.71, 26.15, 91.79, 26.21],
+            details: "Specular radar backscatter absorption verified beneath cloud cover.",
+          },
+          geometry: {
+            type: "Polygon",
+            coordinates: [[
+              [91.71, 26.15],
+              [91.79, 26.15],
+              [91.79, 26.21],
+              [91.71, 26.21],
+              [91.71, 26.15],
+            ]],
+          },
+        },
+      ]);
     }
   };
 
@@ -239,7 +306,12 @@ export default function Home() {
       const elapsedMs = Math.round(performance.now() - startTime);
 
       // Update spatial features overlay on map
-      const features = res.results?.geojson_features || res.results?.spatial_features || res.results?.change_regions || [];
+      const features =
+        res.results?.spatial_features ||
+        res.results?.change_regions ||
+        res.results?.geojson_features ||
+        res.results?.detected_features ||
+        [];
       if (features.length > 0) {
         setDetectedFeatures(features);
       }
